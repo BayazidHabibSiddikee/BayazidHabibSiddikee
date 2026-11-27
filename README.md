@@ -1,89 +1,115 @@
 <p align="center">
-  <img src="banner.png" alt="Bayazid HS" width="100%">
+  <img src="banner.png" alt="Bayazid HS — Engineering across hardware and software" width="100%">
 </p>
 
-<h1 align="center">Hi, I'm Bayazid HS 👋</h1>
-<p align="center">
-  <em>On a mission. Thinks differently. Loves to build.</em>
-</p>
+<h1 align="center">Bayazid Habib Siddikee</h1>
+<p align="center"><strong>Mechatronics Engineering · Embedded Systems · Robotics · AI Systems · Developer Tools</strong></p>
+<p align="center"><em>I learn by building what I wish already existed.</em></p>
 
 ---
 
-I never learned things in order — I learned them by needing them.
+## The story so far
 
-Somewhere along the way that turned into an operating system, because I wanted a computer that actually listened to me instead of the other way around. Then an AI, because the OS needed a mind. Then a browser, a window manager, a file manager, a CNC machine that draws equations from a Telegram message — each one starting the same way: something didn't exist the way I wanted it to, so I stopped waiting and built it.
+I never learned things in a perfectly straight line. I learned them when a project demanded the next piece of knowledge.
 
-I live at the intersection of hardware and software — Arch Linux, embedded chips, and language models — and most of what you'll find here is the record of me teaching myself things a syllabus never got around to.
+It began with small programs and voice commands. When simple rules stopped being enough, I explored language models and built assistants. When an assistant needed a place to live, I started shaping an operating system around it. That path led into browsers, terminal tools, Linux desktop environments, document systems, connected devices, and eventually machines that move in the physical world.
 
----
+The projects are different on the surface, but the question underneath them is usually the same: **how can hardware and software work together to make a useful system?**
 
-### What I Build With
+I am studying Mechatronics Engineering at RUET and use personal projects as a practical laboratory for embedded development, control, robotics, computer vision, AI, and systems engineering. Some repositories are experiments, some are active prototypes, and some are learning records. I try to document the difference rather than present every idea as a finished product.
 
-```
-Languages    →  C · C++ · Python · Dart · HTML · Shell
-Frameworks   →  FastAPI · Flask · React · PySide6 · Flutter
-AI / LLM     →  Ollama · LangChain · LangGraph · OpenRouter · ChromaDB · FAISS · Piper TTS · Whisper
-Hardware     →  ATmega · Arduino · ESP32 · Raspberry Pi · PySerial
-DevOps       →  Docker · Docker Compose · Caddy
-Environment  →  Arch Linux (i3) · terminal-first
-```
+**The journey is the work:** explore broadly, build a working slice, test it, document what failed, and keep improving it.
 
 ---
 
-### 🚀 A Few I'm Proud Of
+## Six doors into my work
 
-**[Marin_OS](https://github.com/BayazidHabibSiddikee/Marin_OS)** — My first real system: a Debian-based OS where an AI is the owner, not the assistant. The project that taught me controlling a computer with code is only the beginning.
+### 01 — Robotics & Autonomy
+Mobile robots, perception, navigation, field missions, and physical interaction.
 
-**[Marin_Kitagawa_v3](https://github.com/BayazidHabibSiddikee/Marin_Kitagawa_v3)** — FastAPI + LangChain + ChromaDB with VRM model support. My daily driver, still actively maintained. The one that started all the others.
+- [Semi-Autonomous Weeding Robot](https://github.com/BayazidHabibSiddikee/Semi-Autonomous-Weeding-Robot) — Raspberry Pi and ESP32 rover architecture, localization, crop-row perception, mission state machine, safety interlocks, web console, and Android client.
+- [7-DOF Robotic Hand](https://github.com/BayazidHabibSiddikee/robotic_hand_7DOF) — robotic-hand project repository.
+- [ROS 2 Learning](https://github.com/BayazidHabibSiddikee/ROS_Learning) — structured ROS 2 exercises and learning notes.
 
-**[SwordFish](https://github.com/BayazidHabibSiddikee/SwordFish)** — A browser built for researchers, not casual scrolling: PDFs, docs, spreadsheets, video downloads, sandboxed IP switching. Built because nothing off-the-shelf worked the way I needed it to.
+### 02 — Mechatronics & Simulation
+From equations and control logic to mechanical design, electronics, and machine behavior.
 
-**[CNC Math Plotter](https://github.com/BayazidHabibSiddikee/CNC-Math-Plotter)** — Write an equation in plain text, send it over Telegram, watch a machine draw it. A physical Desmos.
+- [CNC Math Plotter](https://github.com/BayazidHabibSiddikee/CNC-Math-Plotter) · [CNC Math Plotter (alternate)](https://github.com/BayazidHabibSiddikee/CNC_math_plotter)
+- [Super-car FPV RC Platform](https://github.com/BayazidHabibSiddikee/Super-car) — ESP32-CAM, FreeCAD, KiCad, power distribution, and vehicle control design.
+- [Lab Reports](https://github.com/BayazidHabibSiddikee/Lab_Reports) · [LabGen](https://github.com/BayazidHabibSiddikee/LAB_Expert)
 
-**[SwordWM](https://github.com/BayazidHabibSiddikee/SwordWM)** — My own window manager. Not because the defaults are bad — they're not — but because I wanted mine.
+### 03 — AI & Intelligent Systems
+Local models, retrieval, agents, computer vision, and interfaces that connect digital intelligence to real devices.
 
-**[web_based_terminal](https://github.com/BayazidHabibSiddikee/web_based_terminal)** — Flashing ATmega chips from a browser, no desktop IDE required, built so my friends could stop fighting the Arduino IDE.
+- [Marin OS](https://github.com/BayazidHabibSiddikee/Marin_OS) — a Debian-based AI-centered system prototype with services, web UI, and document retrieval.
+- [OpenCV-Deaf / SignFrame](https://github.com/BayazidHabibSiddikee/OpenCV-Deaf) — fingerspelling recognition, hand tracking, depth vision, and assistive communication experiments.
+- [Learning LangChain](https://github.com/BayazidHabibSiddikee/Learning-Langchain) · [AI Debate](https://github.com/BayazidHabibSiddikee/AI_Debate) · [Agentic AI](https://github.com/BayazidHabibSiddikee/Agentic_AI_BayazidxMarin)
 
-**[SwordFM](https://github.com/BayazidHabibSiddikee/SwordFM) + [SwordFM_Android](https://github.com/BayazidHabibSiddikee/SwordFM_Android)** — A C++ file manager themed for SwordDeck, paired with an Android file manager that currently only shares files over webservice. Next step: merge the two into one cross-platform app with proper Bluetooth file sharing between them.
+### 04 — Systems & Developer Tools
+The tools around the work: browsers, CLIs, operating systems, automation, and research workflows.
 
-**[Fluidsim-Linux](https://github.com/BayazidHabibSiddikee/Fluidsim-Linux)** — Mechatronics work keeps pulling me back to Windows for fluid simulation software. Rebuilding a lightweight version so Linux doesn't have to be the compromise.
+- [SwordCLI](https://github.com/BayazidHabibSiddikee/Sword-CLI) — multi-provider terminal assistant, MCP integration, RAG, and agent workflows.
+- [SwordFish](https://github.com/BayazidHabibSiddikee/SwordFish) — C++/Qt research browser with integrated document and productivity tools.
+- [Web Scraper Toolkit](https://github.com/BayazidHabibSiddikee/Web-Scrapper) · [BHS-OS](https://github.com/BayazidHabibSiddikee/BHS-OS) · [Web Cockpit](https://github.com/BayazidHabibSiddikee/Web-Cockpit)
 
----
+### 05 — Products & Creative Technology
+Interfaces, companion experiences, games, media, and experimental products.
 
-### 📊 GitHub Stats
+- [CupCake](https://github.com/BayazidHabibSiddikee/CupCake) — Android on-device AI companion with voice and ESP32 connectivity.
+- [Snake City](https://github.com/BayazidHabibSiddikee/Snake-City) — 3D browser game built with TypeScript and Three.js.
+- [CyberPaper](https://github.com/BayazidHabibSiddikee/CyberPaper) — Linux desktop HUD and audio-visual workspace.
 
-<p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=BayazidHabibSiddikee&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=BayazidHabibSiddikee&layout=compact&count_private=true&theme=tokyonight" />
-</p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BayazidHabibSiddikee&theme=tokyonight" />
-</p>
+### 06 — Research & Documentation
+Learning records, engineering reports, system specifications, experiments, and the evidence behind the builds.
 
-*Running on [GitHub Stats Extended](https://github.com/stats-organization/github-stats-extended), the maintained successor to the old `github-readme-stats` (which is now archived). If a box still renders blank, it's the shared instance rate-limiting — deploying your own free Vercel instance is the permanent fix.*
-
----
-
-### 📺 YouTube
-
-Project walkthroughs and technical demos on **[@mtemind](https://www.youtube.com/@mtemind)**
-
----
-
-### 🔗 Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bayazid-habib-siddikee-4262412b3)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BayazidHabibSiddikee)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:2208053.mte.ruet@gmail.com)
-
-Certificates and a fuller project showcase live in **[The-Journey-Continues](https://github.com/BayazidHabibSiddikee/The-Journey-Continues)**.
+- [The Journey Continues](https://github.com/BayazidHabibSiddikee/The-Journey-Continues) — certificates, training, and the longer project timeline.
+- [ROS Learning](https://github.com/BayazidHabibSiddikee/ROS_Learning) · [LabGen](https://github.com/BayazidHabibSiddikee/LAB_Expert) · [CyberPaper](https://github.com/BayazidHabibSiddikee/CyberPaper)
 
 ---
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=flat&logo=arch-linux&logoColor=white" alt="Arch Linux">
-  <img src="https://img.shields.io/badge/RUET-Mechatronics-red?style=flat" alt="RUET MTE">
-  <img src="https://img.shields.io/badge/AVR-Embedded-green?style=flat" alt="AVR Embedded">
-</p>
+## Skill library — reusable workflows
+
+I am turning lessons from these repositories into standalone Markdown playbooks that can guide an engineer, developer, or AI coding agent through a repeatable task. They are organized around practical deliverables, validation steps, and explicit limitations.
+
+**[Browse the complete Skill Library →](skills/README.md)**
+
+Initial catalogue:
+
+- **Embedded & Robotics:** [Embedded IoT Prototyping](skills/embedded-iot-prototyping/SKILL.md) · [ESP32 Web Control](skills/esp32-control-and-web-interfaces/SKILL.md) · [Autonomous Rover Engineering](skills/autonomous-agriculture-rover/SKILL.md) · [Robot Perception & SLAM](skills/robot-perception-and-slam/SKILL.md) · [ROS 2 Workflows](skills/ros2-robotics-workflows/SKILL.md) · [CNC Math Plotting](skills/cnc-math-plotter/SKILL.md) · [FPV RC Vehicle Design](skills/fpv-rc-vehicle-design/SKILL.md)
+- **AI & Automation:** [AI Agent CLI & MCP](skills/ai-agent-cli-mcp/SKILL.md) · [Local LLM & RAG](skills/local-llm-rag-systems/SKILL.md) · [Multi-Agent Research](skills/multi-agent-research-debate/SKILL.md) · [Compliant Web Data Extraction](skills/compliant-web-data-extraction/SKILL.md) · [Computer Vision & Sign Interfaces](skills/computer-vision-sign-language/SKILL.md) · [On-Device AI + IoT](skills/on-device-ai-iot-companions/SKILL.md)
+- **Systems & Engineering Delivery:** [Linux Automation](skills/linux-system-automation/SKILL.md) · [Native Desktop & Browser Tools](skills/native-desktop-browser-tools/SKILL.md) · [Lab Report Automation](skills/engineering-lab-report-automation/SKILL.md) · [Bootloader Foundations](skills/operating-system-bootloader-foundations/SKILL.md) · [Desktop HUD Automation](skills/desktop-hud-workspace-automation/SKILL.md) · [Control-System Simulation](skills/engineering-simulation-and-control/SKILL.md) · [Cross-Platform Product Prototyping](skills/multiplatform-product-prototyping/SKILL.md) · [Project Documentation & Release](skills/engineering-project-documentation/SKILL.md)
+
+---
+
+## Tools and technologies
+
+| Area | Working toolkit |
+|---|---|
+| Languages | C, C++, Python, Dart, JavaScript/TypeScript, Kotlin, Shell, x86 Assembly |
+| Embedded & hardware | ATmega/AVR, Arduino, ESP32, Raspberry Pi, sensors, motor drivers, serial/BLE/Wi-Fi |
+| Robotics & vision | ROS 2 learning, OpenCV, PyTorch, MediaPipe, RGB-D/ToF, odometry and control concepts |
+| AI systems | Ollama, LangChain, LangGraph, ChromaDB, FAISS, llama.cpp, OpenAI-compatible APIs, MCP |
+| Application development | FastAPI, Flask, React, Qt6/PySide6, Flutter, Android Jetpack Compose |
+| Engineering tools | FreeCAD, KiCad, ngspice, LaTeX, MATLAB/Simulink and Python-based simulation workflows |
+| Systems & delivery | Arch Linux, Debian, Docker, systemd, Git, GitHub, CMake, CI workflows |
+
+*This is a working toolkit, not a claim of equal depth or production experience in every item. Individual project READMEs describe the actual implementation and current maturity.*
+
+---
+
+## Learning, training & credentials
+
+The longer record of courses, certificates, and industrial training is maintained in **[The Journey Continues](https://github.com/BayazidHabibSiddikee/The-Journey-Continues)**. It includes programming, Linux, networking, cybersecurity, IoT, AI, web development, management, and design learning, along with industrial training at BSRM.
+
+---
+
+## Connect
+
+- **GitHub:** [@BayazidHabibSiddikee](https://github.com/BayazidHabibSiddikee)
+- **LinkedIn:** [Bayazid Habib Siddikee](https://www.linkedin.com/in/bayazid-habib-siddikee-4262412b3)
+- **YouTube:** [The MTE Mind](https://www.youtube.com/@mtemind)
+- **Email:** [2208053.mte.ruet@gmail.com](mailto:2208053.mte.ruet@gmail.com)
+
+---
 
 <p align="center"><em>Still learning. Still building. Still on the mission.</em></p>
