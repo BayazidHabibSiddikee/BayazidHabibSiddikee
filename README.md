@@ -6,6 +6,12 @@
 <p align="center"><strong>Mechatronics Engineering · Embedded Systems · Robotics · AI Systems · Developer Tools</strong></p>
 <p align="center"><em>I learn by building what I wish already existed.</em></p>
 
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=Mechatronics+Engineering;Embedded+Systems+%26+IoT;Robotics+%26+Autonomous+Machines;AI+Agents+%26+Developer+Tools;Building+across+hardware+and+software" alt="Animated typing introduction">
+  </a>
+</p>
+
 ---
 
 ## The story so far
@@ -64,6 +70,43 @@ Learning records, engineering reports, system specifications, experiments, and t
 
 - [The Journey Continues](https://github.com/BayazidHabibSiddikee/The-Journey-Continues) — certificates, training, and the longer project timeline.
 - [ROS Learning](https://github.com/BayazidHabibSiddikee/ROS_Learning) · [LabGen](https://github.com/BayazidHabibSiddikee/LAB_Expert) · [CyberPaper](https://github.com/BayazidHabibSiddikee/CyberPaper)
+
+---
+
+---
+
+## GitHub activity & stats
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=BayazidHabibSiddikee&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile views">
+  <img src="https://img.shields.io/github/followers/BayazidHabibSiddikee?label=FOLLOWERS&style=for-the-badge&logo=github" alt="GitHub followers">
+  <img src="https://img.shields.io/github/stars/BayazidHabibSiddikee?affiliations=OWNER%2CCOLLABORATOR&label=TOTAL%20STARS&style=for-the-badge&logo=github" alt="GitHub stars">
+</p>
+
+<p align="center">
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=BayazidHabibSiddikee&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub profile statistics">
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=BayazidHabibSiddikee&layout=compact&langs_count=8&count_private=true&theme=tokyonight&hide_border=true" alt="Most used programming languages">
+</p>
+
+<p align="center">
+  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=BayazidHabibSiddikee&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
+</p>
+
+<p align="center">
+  <img width="90%" src="https://github-profile-trophy.vercel.app/?username=BayazidHabibSiddikee&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub profile trophies">
+</p>
+
+### Contribution snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BayazidHabibSiddikee/BayazidHabibSiddikee/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BayazidHabibSiddikee/BayazidHabibSiddikee/output/github-contribution-grid-snake.svg">
+    <img alt="Animated snake eating the GitHub contribution graph" src="https://raw.githubusercontent.com/BayazidHabibSiddikee/BayazidHabibSiddikee/output/github-contribution-grid-snake.svg">
+  </picture>
+</p>
+
+*Stats cards update from GitHub data when their image services refresh. The contribution snake is generated automatically by the repository workflow; its first animation appears after the workflow completes successfully.*
 
 ---
 
